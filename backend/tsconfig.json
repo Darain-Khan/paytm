@@ -40,6 +40,7 @@
     "moduleDetection": "force",
     "skipLibCheck": true,
   },
-  "include": ["index.ts"],
+  // "include": ["index.ts"],
+  "include": ["**/*.ts"],
   "exclude": ["node_modules", "dist"]
 }
